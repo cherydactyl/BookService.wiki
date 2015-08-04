@@ -2,7 +2,7 @@
 
 http://www.asp.net/web-api/overview/data/using-web-api-with-entity-framework/part-5
 
-**Lab questions**:
+**Lab questions:**
 
 **Q1:**: What does a select statement do?
 
