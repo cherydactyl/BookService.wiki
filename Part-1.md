@@ -3,7 +3,7 @@
 "When you run the project, and explore how it work, document it.  You may want to do this either on the wiki, or in your code.  It's not necessary to write a lot."
 
 
-**Lab questions**:
+**Lab questions:**
 
 **Q1:** What's different in the routing between this application and the [Previous Application](https://github.com/cherydactyl/MVCMovie)?
 
