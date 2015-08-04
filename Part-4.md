@@ -2,6 +2,8 @@
 
 http://www.asp.net/web-api/overview/data/using-web-api-with-entity-framework/part-4
 
+**Lab questions**:
+
 **Q1:** Describe how you display SQL queries in the debug console.
 
 **A1:** The statement "this.Database.Log = s => System.Diagnostics.Debug.WriteLine(s);" in the BookServiceContext class causes the database log to be bound to the system diagnostic output in Visual Studio.  Once it is added, the trace logs will be output to the debug console.
