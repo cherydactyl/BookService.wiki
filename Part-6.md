@@ -4,14 +4,14 @@ http://www.asp.net/web-api/overview/data/using-web-api-with-entity-framework/par
 
 **Lab questions**:
 
-**Q1**: What does the Install-Package do?
+**Q1:** What does the Install-Package do?
 
-**A1**:
+**A1:**
 
-**Q2**: What is Knockout.js?
+**Q2:** What is Knockout.js?
 
-**A2**:
+**A2:**
 
-**Q3**: What is a view model? 
+**Q3:** What is a view model? 
 
-**A3**:
+**A3:**
