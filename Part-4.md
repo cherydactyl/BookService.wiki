@@ -22,4 +22,4 @@ http://www.asp.net/web-api/overview/data/using-web-api-with-entity-framework/par
 
 **Q5:** What problems are caused by Circular References?
 
-**A5:** 
+**A5:** The scaffolded database interface methods do not handle circular references natively, becasue the query language attempts to serialize (make linear or one-way) the data queries, but entities that also reference the entities that reference them causes the data structure graph to be circular (have a cycle).  It is possible to handle this issue by either using data transfer objects (DTOs) or by changing the way that the formatters (either jSon or XML) be able to handle the data graph cycle.  In the next section of the lab, we will explore DTOs, in part because they have other virtues besides helping to handle circular references.
