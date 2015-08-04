@@ -1,7 +1,8 @@
 ###Part 3: Seeding the Database
 
 http://www.asp.net/web-api/overview/data/using-web-api-with-entity-framework/part-3
-**Lab questions**:
+
+**Lab questions:**
 
 **Q1:** What class handles seeding the database?
 
