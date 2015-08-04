@@ -1,8 +1,12 @@
+###Part 8: Display Item Details
 
+http://www.asp.net/web-api/overview/data/using-web-api-with-entity-framework/part-8
+
+**Lab questions:**
 
 **Q1**: What ko function manages the details binding?
 
-**A1**: The Knockout.js function "data-bind" uses observable data to create text to display in the html. 
+**A1**:  
 
 
 **Q2**:How does the code know whether or not to display details?
