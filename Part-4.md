@@ -2,7 +2,7 @@
 
 http://www.asp.net/web-api/overview/data/using-web-api-with-entity-framework/part-4
 
-**Lab questions**:
+**Lab questions:**
 
 **Q1:** Describe how you display SQL queries in the debug console.
 
