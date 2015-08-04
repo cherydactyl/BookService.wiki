@@ -18,7 +18,7 @@ http://www.asp.net/web-api/overview/data/using-web-api-with-entity-framework/par
 
 **Q4:** How does Entity Framework map key relationships? What are the Model object properties?
 
-**A4:** 
+**A4:** Model objects can have foreign keys as properties.  A foreign key is a key (id or reference number) to another database entry, either in the same table or another table.  In this project, we link books to authors, and (temporarily, because in the current project this causes serialization problems) authors to books.
 
 **Q5:** What problems are caused by Circular References?
 
