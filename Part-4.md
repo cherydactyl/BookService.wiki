@@ -4,11 +4,11 @@ http://www.asp.net/web-api/overview/data/using-web-api-with-entity-framework/par
 
 **Q1:** Describe how you display SQL queries in the debug console.
 
-**A1:** 
+**A1:** The statement "this.Database.Log = s => System.Diagnostics.Debug.WriteLine(s);" in the BookServiceContext class causes the database log to be bound to the system diagnostic output in Visual Studio.  Once it is added, the trace logs will be output to the debug console.
 
 **Q2:** What method controls if related entities are loaded?
 
-**A2:** 
+**A2:** The **System.Data.Entity.Include** method when present will direct eager loading, aka will cause a related/referenced entry to be loaded.  Alternatively, making the navigation property virtual will cause lazy loading to be utilized, in which related entities will only be loaded when it is dereferenced.
 
 **Q3:** What Columns are used to create relationships between tables?
 
