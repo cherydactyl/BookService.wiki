@@ -15,4 +15,6 @@ http://www.asp.net/web-api/overview/data/using-web-api-with-entity-framework/par
 
 [Part 6: Create the JavaScript Client](https://github.com/cherydactyl/BookService/wiki/Part-6)
 
-[Part 7 Create the View (UI)](https://github.com/cherydactyl/BookService/wiki/Part-7)
+[Part 7: Create the View (UI)](https://github.com/cherydactyl/BookService/wiki/Part-7)
+
+[Part 8: Display Item Details ](https://github.com/cherydactyl/BookService/wiki/Part-8)
