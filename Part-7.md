@@ -12,7 +12,7 @@ http://www.asp.net/web-api/overview/data/using-web-api-with-entity-framework/par
 
 **Q2**: What attribute creates a list of elements?
 
-**A2**: Inside the <ul> unordered list element, the data-bind foreach element causes there to be one <li> created for each of the data items so bound (books).
+**A2**: Inside the \<ul\> unordered list element, the data-bind foreach element causes there to be one \<li\> created for each of the data items so bound (books).
 
 
 **Q3**: What URL does the JavaScript use to load the data from the server?  What method is called in your server code?
