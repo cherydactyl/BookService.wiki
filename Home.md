@@ -12,3 +12,7 @@ http://www.asp.net/web-api/overview/data/using-web-api-with-entity-framework/par
 [Part 4: Handling Entity Relations](https://github.com/cherydactyl/BookService/wiki/Part-4)
 
 [Part 5: Create Data Transfer Objects (DTOs)](https://github.com/cherydactyl/BookService/wiki/Part-5)
+
+[Part 6: Create the JavaScript Client](https://github.com/cherydactyl/BookService/wiki/Part-6)
+
+[Part 7 Create the View (UI)](https://github.com/cherydactyl/BookService/wiki/Part-7)
